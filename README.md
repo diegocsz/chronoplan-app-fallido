@@ -47,8 +47,6 @@ mvn spring-boot:run
 
 ```
 
-
-
 ## 4. Especificaciones Técnicas
 
 
