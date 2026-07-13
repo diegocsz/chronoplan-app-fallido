@@ -7,8 +7,6 @@ Este proyecto contiene el backend del sistema **ChronoPlan**, desarrollado como 
 * **Java 25**: Lenguaje base del proyecto.
 * **Spring Boot**: Framework utilizado para la capa de servicios REST.
 * *Configuración inicial generada mediante [Spring Initializr*](https://start.spring.io/).
-
-
 * **Maven**: Gestor de dependencias y ciclo de vida del proyecto.
 
 ## 2. Requisitos Previos (Entorno Arch Linux / Manjaro)
@@ -28,8 +26,8 @@ sudo pacman -S maven
 
 1. **Clonar el repositorio:**
 ```bash
-git clone <url-del-repositorio>
-cd ChronoPlan-Backend
+git clone https://github.com/diegocsz/chronoplan-app-fallido.git
+cd chronoplan-app-fallido
 
 ```
 
@@ -53,7 +51,6 @@ mvn spring-boot:run
 
 ## 4. Especificaciones Técnicas
 
-El núcleo del sistema optimiza el proceso de **Backtracking** mediante el uso eficiente de las siguientes estructuras de datos (detalladas en el informe `FinalAlgoritmos.pdf`):
 
 * **Tablas de dispersión (HashMap)**: Para un acceso O(1) a la información de secciones.
 * **TreeMap**: Para el ordenamiento jerárquico de las franjas horarias.
